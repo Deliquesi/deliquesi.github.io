@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0f1933">
+<title>Deli Que Sí · Comercios</title>
+<meta property="og:title" content="Deli Que Sí · Lista para comercios">
+<meta property="og:description" content="Precios mayoristas, PVP sugerido y margen de cada producto. Armá tu pedido y mandalo por WhatsApp.">
+<meta property="og:image" content="https://deliquesi.github.io/img/og.jpg">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cinzel:wght@700&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f1933;--navy2:#1a2a57;--paper:#eceeee;--card:#fff;--ink:#141b2e;--muted:#59627a;--line:#d6dae1;--gold:#ecc869;--golddk:#8d6a14;--cta:#d6401a;--ok:#1c8a4a;--red:#b3122b;
+--display:"Abril Fatface",Georgia,serif;--caps:"Cinzel",Georgia,serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 var(--body);padding-bottom:96px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* header */
+header{background:radial-gradient(120% 120% at 85% 0%,#25398a 0%,#14224d 45%,#0b1430 100%);color:#fff;padding:26px 0 30px}
+.kick{font:700 .78rem/1 var(--caps);letter-spacing:.2em;color:var(--gold)}
+.brand{font:400 clamp(2.4rem,6vw,3.6rem)/1 var(--display);margin:10px 0 4px}.brand em{font-style:normal;color:var(--gold)}
+.brand small{font:600 .5em/1 var(--body);color:#fff;opacity:.85;letter-spacing:.02em;margin-left:6px}
+.lead{max-width:760px;color:#d3d9ec;margin:8px 0 16px;font-size:1.05rem}
+.conds{display:flex;flex-wrap:wrap;gap:8px}
+.conds span{background:rgba(255,255,255,.08);border:1px solid rgba(236,200,105,.45);border-radius:40px;padding:7px 14px;font-size:.86rem;font-weight:600}
+.conds b{color:var(--gold)}
+.contact{margin-top:14px;font-size:.88rem;color:#c3cae0}.contact a{color:var(--gold);font-weight:700;text-decoration:none}
+/* secciones */
+h2{font:400 1.75rem/1.1 var(--display);margin:30px 0 4px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:40px;padding:8px 14px;font-weight:600;font-size:.9rem;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.chip small{opacity:.6;font-weight:500;margin-left:3px}
+.rubros .chip{padding:10px 16px}
+/* kit */
+.kit{background:#fff;border-radius:18px;margin-top:16px;overflow:hidden;border:1px solid var(--line)}
+.kit-h{background:var(--navy);color:#fff;padding:18px 20px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.kit-h>div:first-child{flex:1 1 420px}.kit-h h3{font:400 1.45rem/1.1 var(--display);margin:0}.kit-h p{margin:6px 0 0;color:#cfd6ea;max-width:700px;font-size:.95rem}
+.kit-sum{text-align:right;min-width:220px}
+.kit-sum .t{font:400 1.6rem/1 var(--display);color:var(--gold)}
+.kit-sum .g{font-size:.88rem;color:#cfd6ea;margin-top:4px}
+.kit-sum button{margin-top:10px;background:var(--gold);color:var(--navy);border:0;border-radius:40px;padding:10px 18px;font-weight:800}
+.kit-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--line)}
+.kit-i{background:#fff;display:flex;gap:12px;padding:12px 14px;align-items:center}
+.kit-i img{width:58px;height:58px;object-fit:contain;flex:none}
+.kit-i .n{font-weight:700;font-size:.9rem;line-height:1.2}.kit-i .m{font-size:.8rem;color:var(--muted)}
+.kit-i .q{margin-left:auto;text-align:right;font-size:.85rem;white-space:nowrap}.kit-i .q b{display:block;font-size:.95rem}
+.kit-f{padding:12px 20px;font-size:.85rem;color:var(--muted);background:#f7f8f8}
+/* herramientas */
+.tools{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.row1{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 260px;border:1.5px solid var(--line);border-radius:40px;padding:10px 16px;background:#fff}
+select{border:1.5px solid var(--line);border-radius:40px;padding:10px 14px;background:#fff}
+.tog{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:40px;padding:9px 14px}
+.fams{margin-top:10px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:thin}
+.brands{margin-top:8px}
+.brands .chip{font-size:.82rem;padding:6px 12px}
+.count{font-size:.85rem;color:var(--muted);margin-top:8px}
+/* banner familia */
+.fhead{margin:18px 0 4px}.fhead h3{font:400 1.45rem/1.1 var(--display);margin:0;color:var(--navy)}.fhead p{margin:4px 0 0;color:var(--muted);font-size:.93rem;max-width:860px}
+.fbanner{margin-top:10px;border-radius:14px;overflow:hidden;background:#fff}
+/* grilla */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px}
+.card{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.ph{position:relative;aspect-ratio:1/1;background:#fff}
+.ph img{width:100%;height:100%;object-fit:contain}
+.ph.cover img{object-fit:cover}
+.noimg{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(150deg,#14224d,#0b1430);color:var(--gold);font:400 1.6rem/1.1 var(--display);text-align:center;padding:16px}
+.badges{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.bd{font:800 .68rem/1 var(--body);letter-spacing:.04em;padding:5px 8px;border-radius:6px;text-transform:uppercase}
+.bd.frio{background:#d9ecff;color:#0b4a8b}.bd.of{background:var(--red);color:#fff}.bd.ex{background:var(--navy);color:var(--gold)}.bd.top{background:#e3f4e8;color:#14693a}
+.mg{position:absolute;top:8px;right:8px;background:var(--ok);color:#fff;border-radius:40px;padding:6px 10px;font:800 .82rem/1 var(--body)}
+.mg.mid{background:#5b8a1c}.mg.low{background:#8a93a8}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
+.b{font:700 .72rem/1.2 var(--caps);letter-spacing:.08em;color:var(--golddk);text-transform:uppercase}
+.n{font-weight:700;line-height:1.25}
+.s{font-size:.84rem;color:var(--muted)}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.prices b{display:block;font-size:1.08rem;color:var(--ink)}
+.prices .pb b{color:var(--cta);font-size:1.25rem}
+.gain{grid-column:1/-1;background:#f2f8f3;color:#14693a;border-radius:8px;padding:6px 8px;font-weight:600}
+.gain.na{background:#f4f5f7;color:var(--muted)}
+.qty{display:flex;align-items:center;gap:6px;margin-top:10px}
+.qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:1.1rem}
+.qty input{width:52px;text-align:center;border:1.5px solid var(--line);border-radius:10px;padding:6px 4px;font-weight:700}
+.qty .bx{margin-left:auto;width:auto;border-radius:40px;padding:0 12px;font-size:.8rem;height:34px}
+.qty.on input{border-color:var(--navy);background:#fffbe9}
+.ask{margin-top:10px;font-size:.85rem}.ask a{color:var(--cta);font-weight:700}
+/* barra pedido */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--navy);color:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.bar .wrap{display:flex;align-items:center;gap:14px;padding:12px 16px}
+.bar .t{font:400 1.4rem/1 var(--display);color:var(--gold)}.bar .i{font-size:.82rem;color:#c3cae0}
+.bar button{margin-left:auto;background:var(--gold);color:var(--navy);border:0;border-radius:40px;padding:12px 20px;font-weight:800}
+/* drawer */
+.dr{position:fixed;inset:0;z-index:20;background:rgba(10,15,35,.55);display:flex;justify-content:flex-end}
+.dr .p{width:min(560px,100%);height:100%;background:#fff;overflow:auto;padding:20px}
+.dr h3{font:400 1.6rem/1.1 var(--display);margin:0 0 10px;color:var(--navy)}
+.x{float:right;border:0;background:none;font-size:1.6rem;line-height:1}
+.ln{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0;font-size:.9rem}
+.ln img{width:44px;height:44px;object-fit:contain}.ln .r{margin-left:auto;text-align:right;white-space:nowrap}
+.ln button{border:0;background:none;color:var(--muted);font-size:1.1rem}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.15rem;margin:14px 0 4px}
+.min{font-size:.88rem;border-radius:10px;padding:8px 10px;margin:8px 0}
+.min.ok{background:#e3f4e8;color:#14693a}.min.no{background:#fff1e0;color:#8a4b06}
+label{display:block;font-weight:700;font-size:.85rem;margin-top:10px}
+.f{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:4px;background:#fff}
+.send{width:100%;margin-top:16px;background:#1f9e4f;color:#fff;border:0;border-radius:40px;padding:14px;font-weight:800;font-size:1rem}
+.send[disabled]{background:#b8bfcc;cursor:not-allowed}
+.need{font-size:.82rem;color:var(--cta);margin-top:6px;text-align:center}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+footer{padding:30px 0 10px;color:var(--muted);font-size:.82rem}
+@media (max-width:560px){.tools{position:static}.brands{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.row1 select,.tog{font-size:.82rem}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.prices{grid-template-columns:1fr}.body{padding:10px}.qty .bx{display:none}.kit-sum{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kick">Ikigai &amp; DeliQueSi · Canal comercios</div>
+    <div class="brand">Deli <em>Que Sí</em> <small>para tu comercio</small></div>
+    <p class="lead">Productos importados y de autor para tu góndola: el precio para el comercio, el precio de venta sugerido y cuánto ganás con cada uno. Elegí tu rubro y te mostramos un pedido de arranque.</p>
+    <div class="conds" id="conds"></div>
+    <div class="contact" id="contact"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>¿Qué comercio tenés?</h2>
+  <p class="sub">Te sugerimos con qué arrancar según lo que suele vender tu rubro. Podés sumarlo entero al pedido y después ajustar cantidades.</p>
+  <div class="chips rubros" id="rubros"></div>
+  <div id="kit"></div>
+
+  <h2 id="cat">Todo el catálogo</h2>
+  <p class="sub">Filtrá por rubro de producto y, adentro, por marca. El margen se calcula sobre el precio de venta sugerido.</p>
+</main>
+<div class="tools"><div class="wrap">
+  <div class="row1">
+    <input class="search" id="q" type="search" placeholder="Buscar producto o marca…" aria-label="Buscar">
+    <select id="sort" aria-label="Ordenar">
+      <option value="mg">Mayor margen</option><option value="gain">Mayor ganancia por unidad</option>
+      <option value="pa">Menor precio</option><option value="pd">Mayor precio</option><option value="az">A-Z</option>
+    </select>
+    <label class="tog"><input type="checkbox" id="noalc"> Sin alcohol</label>
+    <label class="tog"><input type="checkbox" id="frio"> Necesita frío</label>
+  </div>
+  <div class="chips fams" id="fams"></div>
+  <div class="chips brands" id="brands"></div>
+  <div class="count" id="count"></div>
+</div></div>
+<div class="wrap">
+  <div id="fhead"></div>
+  <div class="grid" id="grid"></div>
+  <footer id="foot"></footer>
+</div>
+
+<div class="bar"><div class="wrap">
+  <div><div class="t" id="btot">$ 0</div><div class="i" id="binfo">Tu pedido está vacío</div></div>
+  <button id="open">Ver pedido</button>
+</div></div>
+
+<div class="dr" id="dr" hidden><div class="p" role="dialog" aria-modal="true" aria-labelledby="drt">
+  <button class="x" id="close" aria-label="Cerrar">×</button>
+  <h3 id="drt">Tu pedido</h3>
+  <div id="lines"></div>
+  <div class="tot"><span>Total</span><span id="dtot">$ 0</span></div>
+  <div class="s" id="dgain"></div>
+  <label for="zona">Zona de entrega</label><select class="f" id="zona"></select>
+  <div class="min" id="dmin"></div>
+  <label for="com">Nombre del comercio</label><input class="f" id="com" autocomplete="organization">
+  <label for="dir">Dirección y localidad</label><input class="f" id="dir" autocomplete="street-address">
+  <label for="who">Quién recibe y horario</label><input class="f" id="who" placeholder="Ej.: Laura, de 10 a 13 h">
+  <label for="nota">Comentarios (opcional)</label><input class="f" id="nota">
+  <button class="send" id="send" disabled>Enviar pedido por WhatsApp</button>
+  <div class="need" id="need"></div>
+  <p class="s" style="margin-top:14px">Te confirmamos stock y día de entrega por WhatsApp. Pago contra entrega, en efectivo o transferencia.</p>
+</div></div>
+
+<script>
+const WA='5491156253726';
+const fm=n=>'$ '+Math.round(n).toLocaleString('es-AR');
+const pc=x=>Math.round(x*100)+'%';
+const cap=s=>s.replace(/(^|[\s(\/-])([a-záéíóúñ])/g,(m,a,b)=>a+b.toUpperCase());
+let D,P=[],FAM={},cart={},state={fam:'',brand:'',q:'',noalc:false,frio:false,sort:'mg',rubro:''};
+try{cart=JSON.parse(localStorage.getItem('dqs_b2b_cart')||'{}')}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem('dqs_b2b_cart',JSON.stringify(cart))}catch(e){}};
+
+/* Pedido de arranque por rubro: familias y cuántos productos de cada una; 'pref' suma puntos a palabras clave */
+const RUBROS=[
+ {id:'vinoteca',n:'Vinoteca / bebidas',t:'Lo que suma ticket en una vinoteca: el gin premiado de James Deakin, hidromiel (la novedad que nadie tiene), gins importados para el que busca algo distinto, tónicas y bitters para que se lleven el trago completo.',fam:{jd:1,gk:1,gin:2,barra:2,licores:1,chocolates:1},must:['jd-gin','gk-nordica'],pref:['tónica','bitter','mini','gin']},
+ {id:'almacen',n:'Almacén gourmet / delicatessen',t:'Rotación de góndola con marcas que no están en el súper: mostazas francesas, especias, mermeladas escocesas y francesas, snacks importados y algo de hidromiel para la vidriera.',fam:{almacen:4,mermeladas:3,snacks:3,chocolates:2,regalos:1},must:['gk-tradicional'],pref:['maille','bornibus','mostaza','pretzel','tiyapuy','st. dalfour']},
+ {id:'panaderia',n:'Panadería / confitería',t:'Para el mostrador y la caja: mermeladas para acompañar, galletas francesas en lata, chocolates y estuches que se venden solos en Fiestas.',fam:{mermeladas:4,chocolates:4,regalos:2,aguas:1},pref:['galleta','lata','estuche','mini','mermelada','café']},
+ {id:'cafeteria',n:'Cafetería',t:'Café Segafredo, algo dulce para acompañar (galletas, cubanitos, chocolate peruano), mini mermeladas para el desayuno y aguas Perrier para la heladera.',fam:{mermeladas:3,chocolates:4,aguas:3},pref:['café','segafredo','cubanito','mini','perrier','galleta']},
+ {id:'dietetica',n:'Dietética',t:'Lo que busca el cliente de dietética: mermeladas 100% fruta sin azúcar de caña, hummus, aceite de oliva extra virgen, jugos 100% exprimidos, especias y vinagre de manzana Bragg.',fam:{mermeladas:3,almacen:3,snacks:2,aguas:3},only:1,pref:['st. dalfour','hummus','oliva','fruggina','bragg','badia','sémola','spaghetti']},
+ {id:'kiosco',n:'Kiosco / estación de servicio',t:'Compra de impulso al lado de la caja: snacks importados, chocolates y cubanitos, aguas y latas frías, todo de ticket accesible.',fam:{snacks:4,chocolates:3,aguas:3,barra:2},pref:['pretzel','papas','cubanito','lata','mini','perrier'],max:20000},
+ {id:'bar',n:'Restaurante / bar',t:'Para la barra: tónicas y ginger beer Britvic, bitters The Bitter Truth, jarabes Giffard, gin James Deakin para el gin tonic de la casa y aguas Perrier para la mesa.',fam:{barra:4,gin:1,licores:1,aguas:2},must:['jd-gin'],pref:['tónica','tonic','ginger','bitter','jarabe','sirop','perrier']},
+ {id:'hotel',n:'Hotel / turismo',t:'Minibar y regalos de bienvenida: snacks, chocolates, mini mermeladas para el desayuno, aguas y algo para brindar.',fam:{aguas:3,snacks:2,chocolates:3,mermeladas:2},pref:['mini','28 g','perrier','chocolate','pretzel']},
+ {id:'regaleria',n:'Regalería, florería y bombonería',t:'Productos que ya vienen listos para regalar o que suman a un arreglo: estuches, galletas en lata, chocolates, Gin Bubbles para el arbolito e hidromiel.',fam:{regalos:3,chocolates:3,mermeladas:1},must:['jd-bubbles','gk-azteca'],pref:['estuche','lata','pack','bubbles','chocolate','mini']},
+ {id:'empresa',n:'Empresas: regalos de fin de año',t:'Para armar cajas para clientes y equipo: gin James Deakin, hidromiel, vinos Tierras Altas, estuches y galletas francesas en lata.',fam:{vinos:1,regalos:2,chocolates:2},must:['jd-gin','jd-bubbles','gk-tradicional'],pref:['estuche','lata','bubbles','malbec','chocolate']},
+ {id:'super',n:'Supermercado / autoservicio',t:'Una isla de importados con buena rotación: almacén, snacks, aguas saborizadas, mermeladas y cervezas importadas.',fam:{almacen:4,snacks:3,aguas:3,mermeladas:2,cervezas:2},pref:['kansas','prego','campbell','pretzel','perrier','mermelada'],max:25000}
+];
+
+function mg(p){return p.pvp&&p.pb?1-p.pb/p.pvp:null}
+function gain(p){return p.pvp&&p.pb?p.pvp-p.pb:null}
+function img(p){return p.img?'../img/'+p.img:''}
+function qtyFor(p){ if(p.pb>=25000)return 1; if(p.pb>=10000)return 2; return 3 }
+
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;
+  d.fams.forEach(f=>FAM[f.f]=f);
+  if(FAM.gin)FAM.gin.desc='Gins importados de Inglaterra, Escocia, España, Francia, Alemania y Polonia, en botella y en miniatura. Se venden solo a comercios: no están en la tienda online.';
+  P=d.products.map(p=>Object.assign(p,{n:p.gin?cap(p.n.replace(/\s*(750ml|700ml|x \d.*)$/i,'')):p.n,img:p.img||p.i||''}));
+  // quitar del carrito lo que ya no está
+  Object.keys(cart).forEach(id=>{if(!P.find(p=>p.id===id))delete cart[id]});
+  head();rubros();fams();render();bar();zones();
+});
+
+function head(){
+  const mins=D.min.map(m=>`<b>${fm(m.m)}</b> en ${m.z}`).join(' · ');
+  document.getElementById('conds').innerHTML=`<span>Precios vigentes desde el <b>${D.v}</b></span><span>Pago <b>contra entrega</b>, efectivo o transferencia</span><span><b>Envío sin cargo</b> a CABA y GBA</span><span>Pedido mínimo: ${mins}</span>`;
+  document.getElementById('contact').innerHTML='Pedidos y consultas: '+D.contactos.split(' · ').map(c=>{const m=c.match(/^(\S+)\s+(.+)$/);const tel=(m?m[2]:c).replace(/\D/g,'');return `${m?m[1]:''} <a href="https://wa.me/${tel}" target="_blank" rel="noopener">${m?m[2]:c}</a>`}).join(' · ');
+  document.getElementById('foot').innerHTML=`Precios finales por unidad en pesos para comercios, sujetos a disponibilidad de stock. El margen se calcula sobre el precio de venta al público sugerido: margen = 1 − precio comercio ÷ PVP. En los productos sin PVP sugerido el precio de venta lo definís vos. Beber con moderación. Prohibida la venta de bebidas alcohólicas a menores de 18 años.`;
+}
+
+function rubros(){
+  const el=document.getElementById('rubros');
+  el.innerHTML=RUBROS.map(r=>`<button class="chip" data-r="${r.id}" aria-pressed="false">${r.n}</button>`).join('');
+  el.onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;state.rubro=state.rubro===b.dataset.r?'':b.dataset.r;
+    el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.r===state.rubro));kit()};
+}
+function buildKit(r){
+  const out=(r.must||[]).map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>(p._sc=9,{p,q:qtyFor(p)}));
+  for(const [f,n] of Object.entries(r.fam)){
+    let c=P.filter(p=>p.f===f&&p.mon==='ARS'&&p.img&&p.pb<=(r.max||60000)&&!(r.must||[]).includes(p.id));
+    c.forEach(p=>{const t=(p.n+' '+p.b+' '+p.s).toLowerCase();p._hit=r.pref.filter(k=>t.includes(k)).length;p._sc=(mg(p)??0.25)+0.15*p._hit});
+    if(r.only&&c.filter(p=>p._hit).length>=n)c=c.filter(p=>p._hit);
+    c.sort((a,b)=>b._sc-a._sc);
+    const usados={};let k=0;
+    for(const p of c){if(k>=n)break;if((usados[p.b]||0)>=1&&c.filter(x=>!usados[x.b]).length)continue;usados[p.b]=(usados[p.b]||0)+1;out.push({p,q:qtyFor(p)});k++}
+  }
+  // pedido de arranque razonable: si se pasa del objetivo, se sacan los de menor puntaje (quedan al menos 6)
+  const obj=r.obj||180000;
+  while(out.length>6&&out.reduce((s,i)=>s+i.p.pb*i.q,0)>obj){let w=0;out.forEach((x,i)=>{if(x.p._sc<out[w].p._sc)w=i});out.splice(w,1)}
+  return out;
+}
+function kit(){
+  const el=document.getElementById('kit');const r=RUBROS.find(x=>x.id===state.rubro);
+  if(!r){el.innerHTML='';return}
+  const items=buildKit(r);
+  const tot=items.reduce((s,i)=>s+i.p.pb*i.q,0), g=items.reduce((s,i)=>s+(gain(i.p)||0)*i.q,0), v=items.reduce((s,i)=>s+(i.p.pvp||i.p.pb)*i.q,0);
+  el.innerHTML=`<div class="kit"><div class="kit-h"><div><h3>Pedido de arranque · ${r.n}</h3><p>${r.t}</p></div>
+   <div class="kit-sum"><div class="t">${fm(tot)}</div><div class="g">${items.length} productos · vendiendo todo a PVP ganás ${fm(g)} (${v?pc(g/v):''})</div><button id="addkit">Sumar todo al pedido</button></div></div>
+   <div class="kit-l">${items.map(({p,q})=>`<div class="kit-i"><img src="${img(p)}" alt="" loading="lazy"><div><div class="n">${p.n}</div><div class="m">${p.b} · ${p.s||''}</div></div><div class="q">${q} u. × ${fm(p.pb)}<b>${mg(p)!=null?'margen '+pc(mg(p)):'precio libre'}</b></div></div>`).join('')}</div>
+   <div class="kit-f">Es una sugerencia para empezar: cambiá cantidades o sumá otros productos desde el catálogo. <a href="#cat" id="seefam">Ver estos rubros en el catálogo</a></div></div>`;
+  document.getElementById('addkit').onclick=()=>{items.forEach(({p,q})=>cart[p.id]=(cart[p.id]||0)+q);save();render();bar();openDr()};
+}
+
+function base(){
+  const q=state.q.trim().toLowerCase();
+  return P.filter(p=>(!state.noalc||!p.alc)&&(!state.frio||p.frio)&&(!q||(p.n+' '+p.b+' '+(p.s||'')).toLowerCase().includes(q)));
+}
+function fams(){
+  const el=document.getElementById('fams');const b=base();
+  const list=[{f:'',chip:'Todos'}].concat(D.fams.filter(f=>P.some(p=>p.f===f.f)));
+  el.innerHTML=list.map(f=>{const n=b.filter(p=>!f.f||p.f===f.f).length;return `<button class="chip" data-f="${f.f}" aria-pressed="${state.fam===f.f}">${f.chip||f.name}<small>${n}</small></button>`}).join('');
+  el.onclick=e=>{const c=e.target.closest('[data-f]');if(!c)return;state.fam=c.dataset.f;state.brand='';fams();render()};
+}
+function brands(list){
+  const el=document.getElementById('brands');
+  if(!state.fam){el.innerHTML='';return}
+  const bs=[...new Set(list.map(p=>p.b))].sort((a,b)=>a.localeCompare(b));
+  if(bs.length<2){el.innerHTML='';return}
+  el.innerHTML=`<button class="chip" data-b="" aria-pressed="${!state.brand}">Todas las marcas</button>`+bs.map(b=>`<button class="chip" data-b="${b.replace(/"/g,'&quot;')}" aria-pressed="${state.brand===b}">${b}<small>${list.filter(p=>p.b===b).length}</small></button>`).join('');
+  el.onclick=e=>{const c=e.target.closest('[data-b]');if(!c)return;state.brand=c.dataset.b;render()};
+}
+function card(p){
+  const m=mg(p),g=gain(p),q=cart[p.id]||0,usd=p.mon==='USD';
+  const cls=m==null?'':m>=.3?'':m>=.2?'mid':'low';
+  const noimg=`<div class="noimg">${p.b}</div>`;
+  return `<article class="card" id="p-${p.id}">
+   <div class="ph">${p.img?`<img src="${img(p)}" alt="${p.b} ${p.n}" loading="lazy">`:noimg}
+    <div class="badges">${p.t?`<span class="bd of">${p.t}</span>`:''}${p.frio?'<span class="bd frio">Frío</span>':''}${!p.tienda?'<span class="bd ex">Solo comercios</span>':''}</div>
+    ${m!=null?`<span class="mg ${cls}">${pc(m)}</span>`:''}</div>
+   <div class="body"><div class="b">${p.b}</div><div class="n">${p.n}</div><div class="s">${[p.s,p.uxb?`Caja x ${p.uxb}`:'',p.o].filter(Boolean).join(' · ')}</div>
+    <div class="prices"><div class="pb">Precio comercio<b>${usd?'USD '+p.pb.toLocaleString('es-AR')+'/kg':fm(p.pb)}</b></div><div>PVP sugerido<b>${p.pvp?(usd?'USD '+p.pvp.toLocaleString('es-AR')+'/kg':fm(p.pvp)):'—'}</b></div>
+     ${g!=null?`<div class="gain">Ganás ${usd?'USD '+g.toFixed(2)+'/kg':fm(g)} por unidad${p.uxb&&!usd?` · ${fm(g*p.uxb)} por caja`:''}</div>`:'<div class="gain na">Sin PVP sugerido: el precio de venta lo definís vos</div>'}</div>
+    ${usd?`<div class="ask">Pieza entera, se cotiza según el peso. <a href="https://wa.me/${WA}?text=${encodeURIComponent('Hola Kevin, quiero cotizar: '+p.b+' '+p.n)}" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>`:
+    `<div class="qty ${q?'on':''}" data-id="${p.id}"><button data-d="-1" aria-label="Restar">−</button><input inputmode="numeric" value="${q}" aria-label="Cantidad de ${p.n}"><button data-d="1" aria-label="Sumar">+</button>${p.uxb>1?`<button class="bx" data-d="${p.uxb}">+ caja x${p.uxb}</button>`:''}</div>`}
+   </div></article>`;
+}
+function render(){
+  fams();
+  let list=base();
+  const inFam=state.fam?list.filter(p=>p.f===state.fam):list;
+  brands(inFam);
+  list=inFam.filter(p=>!state.brand||p.b===state.brand);
+  const S={mg:(a,b)=>(mg(b)??-1)-(mg(a)??-1),gain:(a,b)=>(gain(b)??-1)-(gain(a)??-1),pa:(a,b)=>a.pb-b.pb,pd:(a,b)=>b.pb-a.pb,az:(a,b)=>a.n.localeCompare(b.n)};
+  list.sort(S[state.sort]);
+  const f=FAM[state.fam];
+  document.getElementById('fhead').innerHTML=f?`<div class="fhead"><h3>${f.name}</h3><p>${f.desc||''}</p></div>`:'';
+  document.getElementById('count').textContent=`${list.length} productos`+(state.brand?` de ${state.brand}`:'');
+  document.getElementById('grid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No hay productos con ese filtro.</div>';
+}
+document.getElementById('grid').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const id=b.closest('.qty').dataset.id;
+  cart[id]=Math.max(0,(cart[id]||0)+Number(b.dataset.d));if(!cart[id])delete cart[id];save();upd(id)});
+document.getElementById('grid').addEventListener('change',e=>{if(e.target.tagName!=='INPUT')return;const id=e.target.closest('.qty').dataset.id;
+  const v=Math.max(0,parseInt(e.target.value)||0);if(v)cart[id]=v;else delete cart[id];save();upd(id)});
+function upd(id){const el=document.querySelector(`.qty[data-id="${id}"]`);if(el){el.querySelector('input').value=cart[id]||0;el.classList.toggle('on',!!cart[id])}bar()}
+document.getElementById('q').oninput=e=>{state.q=e.target.value;render()};
+document.getElementById('sort').onchange=e=>{state.sort=e.target.value;render()};
+document.getElementById('noalc').onchange=e=>{state.noalc=e.target.checked;render()};
+document.getElementById('frio').onchange=e=>{state.frio=e.target.checked;render()};
+document.addEventListener('click',e=>{if(e.target.id==='seefam'){const r=RUBROS.find(x=>x.id===state.rubro);if(r){state.fam=Object.keys(r.fam)[0];state.brand='';render()}}});
+
+function lines(){return Object.entries(cart).map(([id,q])=>({p:P.find(p=>p.id===id),q})).filter(x=>x.p)}
+function totals(){const L=lines();return{L,t:L.reduce((s,x)=>s+x.p.pb*x.q,0),g:L.reduce((s,x)=>s+(gain(x.p)||0)*x.q,0),u:L.reduce((s,x)=>s+x.q,0)}}
+function zones(){document.getElementById('zona').innerHTML='<option value="">Elegí la zona</option>'+D.min.map((m,i)=>`<option value="${i}">${m.z} (mínimo ${fm(m.m)})</option>`).join('');
+  document.getElementById('zona').onchange=drw;['com','dir','who'].forEach(i=>document.getElementById(i).oninput=check)}
+function bar(){const {L,t,u}=totals();document.getElementById('btot').textContent=fm(t);
+  const mn=D?Math.min(...D.min.map(m=>m.m)):0;
+  document.getElementById('binfo').textContent=L.length?`${L.length} productos · ${u} unidades`+(t<mn?` · faltan ${fm(mn-t)} para el mínimo`:''):'Tu pedido está vacío';
+  if(!document.getElementById('dr').hidden)drw()}
+function openDr(){document.getElementById('dr').hidden=false;drw()}
+document.getElementById('open').onclick=openDr;
+document.getElementById('close').onclick=()=>document.getElementById('dr').hidden=true;
+document.getElementById('dr').onclick=e=>{if(e.target.id==='dr')e.target.hidden=true};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('dr').hidden=true});
+function drw(){const {L,t,g}=totals();
+  document.getElementById('lines').innerHTML=L.length?L.map(({p,q})=>`<div class="ln">${p.img?`<img src="${img(p)}" alt="">`:''}<div><b>${p.n}</b><div class="s">${p.b} · ${q} × ${fm(p.pb)}</div></div><div class="r">${fm(p.pb*q)}<br><button data-rm="${p.id}" aria-label="Quitar">quitar</button></div></div>`).join(''):'<p class="empty">Todavía no sumaste productos.</p>';
+  document.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{delete cart[b.dataset.rm];save();render();bar()});
+  document.getElementById('dtot').textContent=fm(t);
+  document.getElementById('dgain').textContent=g?`Si vendés todo al PVP sugerido, ganás ${fm(g)}.`:'';
+  check()}
+function check(){const {L,t}=totals();const z=document.getElementById('zona').value;const mEl=document.getElementById('dmin');
+  let falta=[];if(!L.length)falta.push('sumá productos');
+  if(z===''){mEl.className='min no';mEl.textContent='Elegí la zona para ver el pedido mínimo.';falta.push('elegí la zona')}
+  else{const m=D.min[z].m;if(t>=m){mEl.className='min ok';mEl.textContent='Llegaste al pedido mínimo. Envío sin cargo.'}else{mEl.className='min no';mEl.textContent=`Te faltan ${fm(m-t)} para el mínimo de ${fm(m)}.`;falta.push('llegá al mínimo')}}
+  ['com','dir','who'].forEach(i=>{if(!document.getElementById(i).value.trim())falta.push({com:'nombre del comercio',dir:'dirección',who:'quién recibe'}[i])});
+  const s=document.getElementById('send');s.disabled=!!falta.length;document.getElementById('need').textContent=falta.length?'Falta: '+falta.join(', ')+'.':'';}
+document.getElementById('send').onclick=()=>{const {L,t}=totals();const z=D.min[document.getElementById('zona').value];
+  const txt=['Hola Kevin, te paso un pedido de comercio:','',...L.map(({p,q})=>`• ${q} × ${p.b} ${p.n}${p.s?' ('+p.s+')':''} — ${fm(p.pb*q)}`),'',`Total: ${fm(t)}`,'',
+   `Comercio: ${document.getElementById('com').value}`,`Dirección: ${document.getElementById('dir').value} (${z.z})`,`Recibe: ${document.getElementById('who').value}`,
+   document.getElementById('nota').value?`Comentarios: ${document.getElementById('nota').value}`:''].filter(x=>x!==null).join('\n');
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`,'_blank','noopener')};
+</script>
+</body>
+</html>
