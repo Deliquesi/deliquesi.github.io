@@ -1,0 +1,11 @@
+[
+ {"id":"cb-gintonic","n":"Experiencia Gin Tonic James Deakin","d":"El gin premiado de la casa con 8 tónicas Britvic: el gin tonic completo para compartir.","items":[["jd-gin",1],["3SALC0075",1],["3SALC0079",1]],"img":"jd_gin_p.jpg"},
+ {"id":"cb-navidad","n":"Combo Navidad James Deakin","d":"Gin James Deakin + caja de Gin Bubbles para el arbolito.","items":[["jd-gin",1],["jd-bubbles",1]],"img":"jd-combo.jpg","fijo":40000},
+ {"id":"cb-detox","n":"Experiencia Refresh Detox","d":"Dos refrescos funcionales Bragg, mermelada de manzana y canela St. Dalfour y 4 Perrier.","items":[["1AYV0093",1],["1AYV0092",1],["1DYM0024",1],["3S-ALC0182",4]]},
+ {"id":"cb-cervezas","n":"Noche de cervezas y snacks del mundo","d":"Erdinger Dunkel y Cusqueña Negra con pretzels Snyder's y papas nativas Tiyapuy.","items":[["3ALC0159",1],["3ALC0464",1],["1Snacks0103",1],["1Snacks0109",1]]},
+ {"id":"cb-peru","n":"Sabores del Perú","d":"6 Cusqueña (dorada, negra y de trigo), 2 chocolates Q'uma y papas nativas Tiyapuy.","items":[["3ALC0465",2],["3ALC0464",2],["3ALC0468",2],["1GYC0259",1],["1GYC0257",1],["1Snacks0108",1]]},
+ {"id":"cb-mocktail","n":"Mocktail Party","d":"Todo para tragos sin alcohol: granadina Giffard, ginger beer Britvic, 4 Maison Perrier y papas nativas.","items":[["3SALC0087",1],["3SALC0078",1],["3S-ALC0200",4],["1Snacks0109",1]]},
+ {"id":"cb-picada","n":"Picada para compartir","d":"Manchego y Creamy & Blue, chutney Snowdonia, Pretzel Crisps y un Malbec Estate de Tierras Altas.","items":[["2Q10233",1],["2Q10177",1],["1ADE0411",1],["1Snacks0092",1],["ta-estate",1]]},
+ {"id":"cb-desayuno","n":"Desayuno francés","d":"Galletas Les Sablés en lata, café Segafredo, 4 mini mermeladas St. Dalfour y Perrier.","items":[["1DYM0325",1],["1DYM0043",1],["8COMB0213",1],["3S-ALC0182",2]]},
+ {"id":"cb-confort","n":"Confort","d":"Sopa crema de pollo Campbell's y La Vaca que Ríe para derretir.","items":[["1CONS0111",1],["2Q10264",1]]}
+]

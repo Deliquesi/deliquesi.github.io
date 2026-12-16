@@ -48,7 +48,7 @@ h2{font:400 1.75rem/1.1 var(--display);margin:30px 0 4px;color:var(--navy)}
 .kit-sum .t{font:400 1.6rem/1 var(--display);color:var(--gold)}
 .kit-sum .g{font-size:.88rem;color:#cfd6ea;margin-top:4px}
 .kit-sum button{margin-top:10px;background:var(--gold);color:var(--navy);border:0;border-radius:40px;padding:10px 18px;font-weight:800}
-.kit-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--line)}
+.kit-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1px;background:var(--line)}
 .kit-i{background:#fff;display:flex;gap:12px;padding:12px 14px;align-items:center}
 .kit-i img{width:58px;height:58px;object-fit:contain;flex:none}
 .kit-i .n{font-weight:700;font-size:.9rem;line-height:1.2}.kit-i .m{font-size:.8rem;color:var(--muted)}
@@ -60,7 +60,22 @@ h2{font:400 1.75rem/1.1 var(--display);margin:30px 0 4px;color:var(--navy)}
 .search{flex:1 1 260px;border:1.5px solid var(--line);border-radius:40px;padding:10px 16px;background:#fff}
 select{border:1.5px solid var(--line);border-radius:40px;padding:10px 14px;background:#fff}
 .tog{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:40px;padding:9px 14px}
-.fams{margin-top:10px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:thin}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;position:relative}
+.dd{position:relative}
+.dd>button{border:1.5px solid var(--line);background:#fff;border-radius:40px;padding:8px 14px;font-weight:700;font-size:.88rem;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.dd>button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.dd>button .car{font-size:.7em;margin-left:4px}
+.menu{position:absolute;top:calc(100% + 6px);left:0;z-index:8;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(15,25,51,.18);padding:8px;min-width:250px;max-height:60vh;overflow:auto}
+.menu button{display:flex;justify-content:space-between;gap:16px;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-radius:8px;font-weight:600;font-size:.9rem}
+.menu button:hover,.menu button[aria-pressed=true]{background:#f1f2f5}.menu button small{color:var(--muted);font-weight:500}
+.menu .all{border-bottom:1px solid var(--line);border-radius:8px 8px 0 0;margin-bottom:4px;color:var(--golddk)}
+.crumb{font-size:.85rem;color:var(--muted);margin-top:8px}.crumb b{color:var(--ink)}
+.combos{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}
+.cb{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cb .ph{aspect-ratio:auto;height:200px;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:4px;padding:8px;background:#fff;border-bottom:1px solid var(--line)}.cb .ph img{width:100%;height:100%;object-fit:contain;min-width:0}
+.cb .body{gap:6px}.cb h4{font:400 1.2rem/1.15 var(--display);margin:0;color:var(--navy)}
+.cb ul{margin:4px 0 0;padding-left:18px;font-size:.84rem;color:var(--muted)}
+.cb .add{margin-top:10px;background:var(--navy);color:var(--gold);border:0;border-radius:40px;padding:10px 14px;font-weight:800}
 .brands{margin-top:8px}
 .brands .chip{font-size:.82rem;padding:6px 12px}
 .count{font-size:.85rem;color:var(--muted);margin-top:8px}
@@ -77,14 +92,16 @@ select{border:1.5px solid var(--line);border-radius:40px;padding:10px 14px;backg
 .badges{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
 .bd{font:800 .68rem/1 var(--body);letter-spacing:.04em;padding:5px 8px;border-radius:6px;text-transform:uppercase}
 .bd.frio{background:#d9ecff;color:#0b4a8b}.bd.of{background:var(--red);color:#fff}.bd.ex{background:var(--navy);color:var(--gold)}.bd.top{background:#e3f4e8;color:#14693a}
-.mg{position:absolute;top:8px;right:8px;background:var(--ok);color:#fff;border-radius:40px;padding:6px 10px;font:800 .82rem/1 var(--body)}
+.mg{position:absolute;top:8px;right:8px;background:var(--ok);color:#fff;border-radius:12px;padding:5px 9px;font:800 .9rem/1 var(--body);text-align:center}
+.mg small{display:block;font:700 .56rem/1.1 var(--body);letter-spacing:.04em;text-transform:uppercase;opacity:.9;margin-bottom:2px}
 .mg.mid{background:#5b8a1c}.mg.low{background:#8a93a8}
 .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
-.b{font:700 .72rem/1.2 var(--caps);letter-spacing:.08em;color:var(--golddk);text-transform:uppercase}
-.n{font-weight:700;line-height:1.25}
+.b{font:800 1.02rem/1.15 var(--caps);letter-spacing:.04em;color:var(--golddk);text-transform:uppercase}
+.n{font-weight:600;font-size:.9rem;line-height:1.25}
 .s{font-size:.84rem;color:var(--muted)}
 .prices{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
 .prices b{display:block;font-size:1.08rem;color:var(--ink)}
+.prices .pv,.prices .pv b{font-size:.78rem;font-weight:600}
 .prices .pb b{color:var(--cta);font-size:1.25rem}
 .gain{grid-column:1/-1;background:#f2f8f3;color:#14693a;border-radius:8px;padding:6px 8px;font-weight:600}
 .gain.na{background:#f4f5f7;color:var(--muted)}
@@ -137,20 +154,23 @@ footer{padding:30px 0 10px;color:var(--muted);font-size:.82rem}
   <div class="chips rubros" id="rubros"></div>
   <div id="kit"></div>
 
+  <h2 id="combos">Combos y experiencias</h2>
+  <p class="sub">Combos armados con productos de la lista, listos para vender como regalo o experiencia. Sumalos al pedido y armalos en tu local.</p>
+  <div class="combos" id="cbs"></div>
   <h2 id="cat">Todo el catálogo</h2>
-  <p class="sub">Filtrá por rubro de producto y, adentro, por marca. El margen se calcula sobre el precio de venta sugerido.</p>
+  <p class="sub">Elegí una categoría del menú y, adentro, la marca. Si elegiste tu rubro arriba, te mostramos lo que suele vender tu comercio.</p>
 </main>
 <div class="tools"><div class="wrap">
   <div class="row1">
     <input class="search" id="q" type="search" placeholder="Buscar producto o marca…" aria-label="Buscar">
     <select id="sort" aria-label="Ordenar">
-      <option value="mg">Mayor margen</option><option value="gain">Mayor ganancia por unidad</option>
+      <option value="cat">Categoría y marca</option><option value="mg">Mayor margen</option><option value="gain">Mayor ganancia por unidad</option>
       <option value="pa">Menor precio</option><option value="pd">Mayor precio</option><option value="az">A-Z</option>
     </select>
     <label class="tog"><input type="checkbox" id="noalc"> Sin alcohol</label>
     <label class="tog"><input type="checkbox" id="frio"> Necesita frío</label>
   </div>
-  <div class="chips fams" id="fams"></div>
+  <div class="nav" id="nav"></div><div class="crumb" id="crumb"></div>
   <div class="chips brands" id="brands"></div>
   <div class="count" id="count"></div>
 </div></div>
@@ -187,23 +207,22 @@ const WA='5491156253726';
 const fm=n=>'$ '+Math.round(n).toLocaleString('es-AR');
 const pc=x=>Math.round(x*100)+'%';
 const cap=s=>s.replace(/(^|[\s(\/-])([a-záéíóúñ])/g,(m,a,b)=>a+b.toUpperCase());
-let D,P=[],FAM={},cart={},state={fam:'',brand:'',q:'',noalc:false,frio:false,sort:'mg',rubro:''};
+let D,P=[],FAM={},cart={},state={cat:'',sub:'',brand:'',q:'',noalc:false,frio:false,sort:'cat',rubro:''},open='';
+const CATS=['Almacén','Bebidas sin alcohol','Bebidas con alcohol','Regalería'];
 try{cart=JSON.parse(localStorage.getItem('dqs_b2b_cart')||'{}')}catch(e){cart={}}
 const save=()=>{try{localStorage.setItem('dqs_b2b_cart',JSON.stringify(cart))}catch(e){}};
 
 /* Pedido de arranque por rubro: familias y cuántos productos de cada una; 'pref' suma puntos a palabras clave */
 const RUBROS=[
- {id:'vinoteca',n:'Vinoteca / bebidas',t:'Lo que suma ticket en una vinoteca: el gin premiado de James Deakin, hidromiel (la novedad que nadie tiene), gins importados para el que busca algo distinto, tónicas y bitters para que se lleven el trago completo.',fam:{jd:1,gk:1,gin:2,barra:2,licores:1,chocolates:1},must:['jd-gin','gk-nordica'],pref:['tónica','bitter','mini','gin']},
+ {id:'vinoteca',n:'Vinoteca / bebidas',t:'Todo lo que vende una vinoteca además del vino: gin James Deakin, hidromiel, gins importados, licores, cervezas, la barra en casa, quesos, picadas, chocolates, aceites de oliva y regalería.',fam:{jd:1,gk:1,gin:2,barra:2,licores:1,chocolates:1},must:['jd-gin','gk-nordica'],pref:['tónica','bitter','mini','gin']},
  {id:'almacen',n:'Almacén gourmet / delicatessen',t:'Rotación de góndola con marcas que no están en el súper: mostazas francesas, especias, mermeladas escocesas y francesas, snacks importados y algo de hidromiel para la vidriera.',fam:{almacen:4,mermeladas:3,snacks:3,chocolates:2,regalos:1},must:['gk-tradicional'],pref:['maille','bornibus','mostaza','pretzel','tiyapuy','st. dalfour']},
- {id:'panaderia',n:'Panadería / confitería',t:'Para el mostrador y la caja: mermeladas para acompañar, galletas francesas en lata, chocolates y estuches que se venden solos en Fiestas.',fam:{mermeladas:4,chocolates:4,regalos:2,aguas:1},pref:['galleta','lata','estuche','mini','mermelada','café']},
- {id:'cafeteria',n:'Cafetería',t:'Café Segafredo, algo dulce para acompañar (galletas, cubanitos, chocolate peruano), mini mermeladas para el desayuno y aguas Perrier para la heladera.',fam:{mermeladas:3,chocolates:4,aguas:3},pref:['café','segafredo','cubanito','mini','perrier','galleta']},
- {id:'dietetica',n:'Dietética',t:'Lo que busca el cliente de dietética: mermeladas 100% fruta sin azúcar de caña, hummus, aceite de oliva extra virgen, jugos 100% exprimidos, especias y vinagre de manzana Bragg.',fam:{mermeladas:3,almacen:3,snacks:2,aguas:3},only:1,pref:['st. dalfour','hummus','oliva','fruggina','bragg','badia','sémola','spaghetti']},
- {id:'kiosco',n:'Kiosco / estación de servicio',t:'Compra de impulso al lado de la caja: snacks importados, chocolates y cubanitos, aguas y latas frías, todo de ticket accesible.',fam:{snacks:4,chocolates:3,aguas:3,barra:2},pref:['pretzel','papas','cubanito','lata','mini','perrier'],max:20000},
- {id:'bar',n:'Restaurante / bar',t:'Para la barra: tónicas y ginger beer Britvic, bitters The Bitter Truth, jarabes Giffard, gin James Deakin para el gin tonic de la casa y aguas Perrier para la mesa.',fam:{barra:4,gin:1,licores:1,aguas:2},must:['jd-gin'],pref:['tónica','tonic','ginger','bitter','jarabe','sirop','perrier']},
- {id:'hotel',n:'Hotel / turismo',t:'Minibar y regalos de bienvenida: snacks, chocolates, mini mermeladas para el desayuno, aguas y algo para brindar.',fam:{aguas:3,snacks:2,chocolates:3,mermeladas:2},pref:['mini','28 g','perrier','chocolate','pretzel']},
- {id:'regaleria',n:'Regalería, florería y bombonería',t:'Productos que ya vienen listos para regalar o que suman a un arreglo: estuches, galletas en lata, chocolates, Gin Bubbles para el arbolito e hidromiel.',fam:{regalos:3,chocolates:3,mermeladas:1},must:['jd-bubbles','gk-azteca'],pref:['estuche','lata','pack','bubbles','chocolate','mini']},
- {id:'empresa',n:'Empresas: regalos de fin de año',t:'Para armar cajas para clientes y equipo: gin James Deakin, hidromiel, vinos Tierras Altas, estuches y galletas francesas en lata.',fam:{vinos:1,regalos:2,chocolates:2},must:['jd-gin','jd-bubbles','gk-tradicional'],pref:['estuche','lata','bubbles','malbec','chocolate']},
- {id:'super',n:'Supermercado / autoservicio',t:'Una isla de importados con buena rotación: almacén, snacks, aguas saborizadas, mermeladas y cervezas importadas.',fam:{almacen:4,snacks:3,aguas:3,mermeladas:2,cervezas:2},pref:['kansas','prego','campbell','pretzel','perrier','mermelada'],max:25000}
+ {id:'panaderia',n:'Panadería / confitería',t:'Para el mostrador: todas las mermeladas, snacks y picadas, sopas Campbell\'s, aderezos, bebidas sin alcohol, quesos, café, Snowdonia, Caprice y regalería.',fam:{mermeladas:4,chocolates:4,regalos:2,aguas:1},pref:['galleta','lata','estuche','mini','mermelada','café']},
+ {id:'cafeteria',n:'Cafetería',t:'Café Segafredo, mermeladas, jugos, Perrier y Maison Perrier, V8, Britvic, galletas La Mère Poulard, cubanitos Caprice, Kansas y algo para acompañar.',fam:{mermeladas:3,chocolates:4,aguas:3},pref:['café','segafredo','cubanito','mini','perrier','galleta']},
+ {id:'dietetica',n:'Dietética',t:'Mermeladas 100% fruta, aceites de oliva, Campbell\'s, pepinos Herr Kukumber, snacks, quesos, hummus, bebidas sin alcohol, aderezos, chocolates, Bonalma y Snowdonia.',fam:{mermeladas:3,almacen:3,snacks:2,aguas:3},only:1,pref:['st. dalfour','hummus','oliva','fruggina','bragg','badia','sémola','spaghetti']},
+ {id:'kiosco',n:'Kiosco / estación de servicio',t:'Compra de impulso: snacks, chocolates y galletas, sopas Campbell\'s, bebidas sin alcohol y tónicas, Perrier, cervezas, champagne, aderezos, Snowdonia y hummus Kyros.',fam:{snacks:4,chocolates:3,aguas:3,barra:2},pref:['pretzel','papas','cubanito','lata','mini','perrier'],max:20000},
+ {id:'bar',n:'Restaurante / bar',t:'Para la barra y la cocina: todas las bebidas con alcohol, cervezas, bitters, tónicas, jarabes, salsas y aderezos, mermeladas en balde, Snowdonia e ibéricos Montellano.',fam:{barra:4,gin:1,licores:1,aguas:2},must:['jd-gin'],pref:['tónica','tonic','ginger','bitter','jarabe','sirop','perrier']},
+ {id:'hotel',n:'Hotel / turismo',t:'Minibar, desayuno y regalos: mermeladas, chocolates y galletas, sopas, snacks, quesos, aderezos, aceites de oliva, bebidas con y sin alcohol y regalería.',fam:{aguas:3,snacks:2,chocolates:3,mermeladas:2},pref:['mini','28 g','perrier','chocolate','pretzel']},
+ {id:'super',n:'Supermercado / autoservicio',t:'Una isla de importados con buena rotación: almacén, snacks, aguas saborizadas, mermeladas y cervezas importadas. Te mostramos todo el catálogo.',fam:{almacen:4,snacks:3,aguas:3,mermeladas:2,cervezas:2},pref:['kansas','prego','campbell','pretzel','perrier','mermelada'],max:25000}
 ];
 
 function mg(p){return p.pvp&&p.pb?1-p.pb/p.pvp:null}
@@ -217,7 +236,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;
   P=d.products.map(p=>Object.assign(p,{n:p.gin?cap(p.n.replace(/\s*(750ml|700ml|x \d.*)$/i,'')):p.n,img:p.img||p.i||''}));
   // quitar del carrito lo que ya no está
   Object.keys(cart).forEach(id=>{if(!P.find(p=>p.id===id))delete cart[id]});
-  head();rubros();fams();render();bar();zones();
+  head();rubros();combos();render();bar();zones();
 });
 
 function head(){
@@ -231,12 +250,12 @@ function rubros(){
   const el=document.getElementById('rubros');
   el.innerHTML=RUBROS.map(r=>`<button class="chip" data-r="${r.id}" aria-pressed="false">${r.n}</button>`).join('');
   el.onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;state.rubro=state.rubro===b.dataset.r?'':b.dataset.r;
-    el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.r===state.rubro));kit()};
+    el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.r===state.rubro));kit();render()};
 }
 function buildKit(r){
-  const out=(r.must||[]).map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>(p._sc=9,{p,q:qtyFor(p)}));
+  const out=[...new Set([...(r.must||[]),'jd-bubbles'])].map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>(p._sc=9,{p,q:qtyFor(p)}));
   for(const [f,n] of Object.entries(r.fam)){
-    let c=P.filter(p=>p.f===f&&p.mon==='ARS'&&p.img&&p.pb<=(r.max||60000)&&!(r.must||[]).includes(p.id));
+    let c=P.filter(p=>p.f===f&&p.r.includes(r.id)&&p.mon==='ARS'&&p.img&&p.pb<=(r.max||60000)&&!(r.must||[]).includes(p.id)&&p.id!=='jd-bubbles');
     c.forEach(p=>{const t=(p.n+' '+p.b+' '+p.s).toLowerCase();p._hit=r.pref.filter(k=>t.includes(k)).length;p._sc=(mg(p)??0.25)+0.15*p._hit});
     if(r.only&&c.filter(p=>p._hit).length>=n)c=c.filter(p=>p._hit);
     c.sort((a,b)=>b._sc-a._sc);
@@ -256,23 +275,32 @@ function kit(){
   el.innerHTML=`<div class="kit"><div class="kit-h"><div><h3>Pedido de arranque · ${r.n}</h3><p>${r.t}</p></div>
    <div class="kit-sum"><div class="t">${fm(tot)}</div><div class="g">${items.length} productos · vendiendo todo a PVP ganás ${fm(g)} (${v?pc(g/v):''})</div><button id="addkit">Sumar todo al pedido</button></div></div>
    <div class="kit-l">${items.map(({p,q})=>`<div class="kit-i"><img src="${img(p)}" alt="" loading="lazy"><div><div class="n">${p.n}</div><div class="m">${p.b} · ${p.s||''}</div></div><div class="q">${q} u. × ${fm(p.pb)}<b>${mg(p)!=null?'margen '+pc(mg(p)):'precio libre'}</b></div></div>`).join('')}</div>
-   <div class="kit-f">Es una sugerencia para empezar: cambiá cantidades o sumá otros productos desde el catálogo. <a href="#cat" id="seefam">Ver estos rubros en el catálogo</a></div></div>`;
+   <div class="kit-f">Es una sugerencia para empezar: cambiá cantidades o sumá otros productos. Abajo, el catálogo ya muestra solo lo que suele vender tu rubro (${P.filter(p=>p.r.includes(r.id)).length} productos). <a href="#cat">Ir al catálogo</a></div></div>`;
   document.getElementById('addkit').onclick=()=>{items.forEach(({p,q})=>cart[p.id]=(cart[p.id]||0)+q);save();render();bar();openDr()};
 }
 
 function base(){
   const q=state.q.trim().toLowerCase();
-  return P.filter(p=>(!state.noalc||!p.alc)&&(!state.frio||p.frio)&&(!q||(p.n+' '+p.b+' '+(p.s||'')).toLowerCase().includes(q)));
+  return P.filter(p=>(!state.rubro||p.r.includes(state.rubro))&&(!state.noalc||!p.alc)&&(!state.frio||p.frio)&&(!q||(p.n+' '+p.b+' '+(p.s||'')).toLowerCase().includes(q)));
 }
-function fams(){
-  const el=document.getElementById('fams');const b=base();
-  const list=[{f:'',chip:'Todos'}].concat(D.fams.filter(f=>P.some(p=>p.f===f.f)));
-  el.innerHTML=list.map(f=>{const n=b.filter(p=>!f.f||p.f===f.f).length;return `<button class="chip" data-f="${f.f}" aria-pressed="${state.fam===f.f}">${f.chip||f.name}<small>${n}</small></button>`}).join('');
-  el.onclick=e=>{const c=e.target.closest('[data-f]');if(!c)return;state.fam=c.dataset.f;state.brand='';fams();render()};
+function nav(){
+  const el=document.getElementById('nav');const b=base();
+  const cnt=(c,sb)=>b.filter(p=>p.cat===c&&(!sb||p.sub===sb)).length;
+  let h=`<div class="dd"><button data-all aria-pressed="${!state.cat}">Todo <small>${b.length}</small></button></div>`;
+  for(const c of CATS){const subs=[...new Set(P.filter(p=>p.cat===c).map(p=>p.sub))];
+    h+=`<div class="dd"><button data-c="${c}" aria-pressed="${state.cat===c}" aria-expanded="${open===c}">${c}${state.cat===c&&state.sub?': '+state.sub:''}<span class="car">▾</span></button>`;
+    if(open===c)h+=`<div class="menu"><button class="all" data-c2="${c}" data-s="">Todo ${c.toLowerCase()} <small>${cnt(c)}</small></button>`+subs.filter(sb=>cnt(c,sb)).map(sb=>`<button data-c2="${c}" data-s="${sb}" aria-pressed="${state.cat===c&&state.sub===sb}">${sb}<small>${cnt(c,sb)}</small></button>`).join('')+'</div>';
+    h+='</div>'}
+  h+=`<div class="dd"><button onclick="location.hash='combos'">Combos</button></div>`;
+  el.innerHTML=h;
+  el.onclick=e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();
+    if(t.hasAttribute('data-all')){state.cat='';state.sub='';state.brand='';open='';render();return}
+    if(t.dataset.c){open=open===t.dataset.c?'':t.dataset.c;nav();return}
+    if(t.dataset.c2){state.cat=t.dataset.c2;state.sub=t.dataset.s;state.brand='';open='';render();document.getElementById('cat').scrollIntoView({behavior:'smooth'})}};
 }
 function brands(list){
   const el=document.getElementById('brands');
-  if(!state.fam){el.innerHTML='';return}
+  if(!state.cat){el.innerHTML='';return}
   const bs=[...new Set(list.map(p=>p.b))].sort((a,b)=>a.localeCompare(b));
   if(bs.length<2){el.innerHTML='';return}
   el.innerHTML=`<button class="chip" data-b="" aria-pressed="${!state.brand}">Todas las marcas</button>`+bs.map(b=>`<button class="chip" data-b="${b.replace(/"/g,'&quot;')}" aria-pressed="${state.brand===b}">${b}<small>${list.filter(p=>p.b===b).length}</small></button>`).join('');
@@ -285,26 +313,35 @@ function card(p){
   return `<article class="card" id="p-${p.id}">
    <div class="ph">${p.img?`<img src="${img(p)}" alt="${p.b} ${p.n}" loading="lazy">`:noimg}
     <div class="badges">${p.t?`<span class="bd of">${p.t}</span>`:''}${p.frio?'<span class="bd frio">Frío</span>':''}${!p.tienda?'<span class="bd ex">Solo comercios</span>':''}</div>
-    ${m!=null?`<span class="mg ${cls}">${pc(m)}</span>`:''}</div>
+    ${m!=null?`<span class="mg ${cls}"><small>Margen PVP</small>${pc(m)}</span>`:''}</div>
    <div class="body"><div class="b">${p.b}</div><div class="n">${p.n}</div><div class="s">${[p.s,p.uxb?`Caja x ${p.uxb}`:'',p.o].filter(Boolean).join(' · ')}</div>
-    <div class="prices"><div class="pb">Precio comercio<b>${usd?'USD '+p.pb.toLocaleString('es-AR')+'/kg':fm(p.pb)}</b></div><div>PVP sugerido<b>${p.pvp?(usd?'USD '+p.pvp.toLocaleString('es-AR')+'/kg':fm(p.pvp)):'—'}</b></div>
+    <div class="prices"><div class="pb">Precio comercio<b>${usd?'USD '+p.pb.toLocaleString('es-AR')+'/kg':fm(p.pb)}</b></div><div class="pv">PVP sugerido<b>${p.pvp?(usd?'USD '+p.pvp.toLocaleString('es-AR')+'/kg':fm(p.pvp)):'—'}</b></div>
      ${g!=null?`<div class="gain">Ganás ${usd?'USD '+g.toFixed(2)+'/kg':fm(g)} por unidad${p.uxb&&!usd?` · ${fm(g*p.uxb)} por caja`:''}</div>`:'<div class="gain na">Sin PVP sugerido: el precio de venta lo definís vos</div>'}</div>
     ${usd?`<div class="ask">Pieza entera, se cotiza según el peso. <a href="https://wa.me/${WA}?text=${encodeURIComponent('Hola Kevin, quiero cotizar: '+p.b+' '+p.n)}" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>`:
     `<div class="qty ${q?'on':''}" data-id="${p.id}"><button data-d="-1" aria-label="Restar">−</button><input inputmode="numeric" value="${q}" aria-label="Cantidad de ${p.n}"><button data-d="1" aria-label="Sumar">+</button>${p.uxb>1?`<button class="bx" data-d="${p.uxb}">+ caja x${p.uxb}</button>`:''}</div>`}
    </div></article>`;
 }
 function render(){
-  fams();
-  let list=base();
-  const inFam=state.fam?list.filter(p=>p.f===state.fam):list;
-  brands(inFam);
-  list=inFam.filter(p=>!state.brand||p.b===state.brand);
-  const S={mg:(a,b)=>(mg(b)??-1)-(mg(a)??-1),gain:(a,b)=>(gain(b)??-1)-(gain(a)??-1),pa:(a,b)=>a.pb-b.pb,pd:(a,b)=>b.pb-a.pb,az:(a,b)=>a.n.localeCompare(b.n)};
+  nav();
+  let list=base().filter(p=>(!state.cat||p.cat===state.cat)&&(!state.sub||p.sub===state.sub));
+  brands(list);
+  list=list.filter(p=>!state.brand||p.b===state.brand);
+  const ord=p=>CATS.indexOf(p.cat)*1000+[...new Set(P.filter(x=>x.cat===p.cat).map(x=>x.sub))].indexOf(p.sub);
+  const S={cat:(a,b)=>ord(a)-ord(b)||a.b.localeCompare(b.b)||a.n.localeCompare(b.n),mg:(a,b)=>(mg(b)??-1)-(mg(a)??-1),gain:(a,b)=>(gain(b)??-1)-(gain(a)??-1),pa:(a,b)=>a.pb-b.pb,pd:(a,b)=>b.pb-a.pb,az:(a,b)=>a.n.localeCompare(b.n)};
   list.sort(S[state.sort]);
-  const f=FAM[state.fam];
-  document.getElementById('fhead').innerHTML=f?`<div class="fhead"><h3>${f.name}</h3><p>${f.desc||''}</p></div>`:'';
-  document.getElementById('count').textContent=`${list.length} productos`+(state.brand?` de ${state.brand}`:'');
+  const r=RUBROS.find(x=>x.id===state.rubro);
+  document.getElementById('crumb').innerHTML=(r?`Rubro: <b>${r.n}</b> · `:'')+(state.cat?`<b>${state.cat}</b>${state.sub?' › <b>'+state.sub+'</b>':''}`:'Todas las categorías')+(state.brand?' › <b>'+state.brand+'</b>':'');
+  document.getElementById('fhead').innerHTML='';
+  document.getElementById('count').textContent=`${list.length} productos`;
   document.getElementById('grid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No hay productos con ese filtro.</div>';
+}
+function combos(){
+  const el=document.getElementById('cbs');
+  el.innerHTML=(D.combos||[]).map(c=>{const m=1-c.pb/c.pvp;return `<article class="cb"><div class="ph" style="--n:${Math.min(4,c.items.length)}">${c.items.slice(0,4).map(([id])=>{const p=P.find(x=>x.id===id);return p&&p.img?`<img src="../img/${p.img}" alt="" loading="lazy">`:''}).join('')}<span class="mg"><small>Margen PVP</small>${pc(m)}</span></div>
+   <div class="body"><h4>${c.n}</h4><div class="s">${c.d}</div><ul>${c.items.map(([id,q])=>{const p=P.find(x=>x.id===id);return p?`<li>${q} × ${p.n.includes(p.b)?'':p.b+' '}${p.n}${p.s?' ('+p.s+')':''}</li>`:''}).join('')}</ul>
+   <div class="prices"><div class="pb">Precio comercio<b>${fm(c.pb)}</b></div><div class="pv">PVP sugerido<b>${fm(c.pvp)}</b></div><div class="gain">Ganás ${fm(c.pvp-c.pb)} por combo</div></div>
+   <button class="add" data-cb="${c.id}">Sumar combo al pedido</button></div></article>`}).join('');
+  el.onclick=e=>{const b=e.target.closest('[data-cb]');if(!b)return;const c=D.combos.find(x=>x.id===b.dataset.cb);c.items.forEach(([id,q])=>cart[id]=(cart[id]||0)+q);save();render();bar();b.textContent='¡Sumado! Sumar otro';};
 }
 document.getElementById('grid').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const id=b.closest('.qty').dataset.id;
   cart[id]=Math.max(0,(cart[id]||0)+Number(b.dataset.d));if(!cart[id])delete cart[id];save();upd(id)});
@@ -315,7 +352,7 @@ document.getElementById('q').oninput=e=>{state.q=e.target.value;render()};
 document.getElementById('sort').onchange=e=>{state.sort=e.target.value;render()};
 document.getElementById('noalc').onchange=e=>{state.noalc=e.target.checked;render()};
 document.getElementById('frio').onchange=e=>{state.frio=e.target.checked;render()};
-document.addEventListener('click',e=>{if(e.target.id==='seefam'){const r=RUBROS.find(x=>x.id===state.rubro);if(r){state.fam=Object.keys(r.fam)[0];state.brand='';render()}}});
+document.addEventListener('click',e=>{if(open&&!e.target.closest('.dd')){open='';nav()}});
 
 function lines(){return Object.entries(cart).map(([id,q])=>({p:P.find(p=>p.id===id),q})).filter(x=>x.p)}
 function totals(){const L=lines();return{L,t:L.reduce((s,x)=>s+x.p.pb*x.q,0),g:L.reduce((s,x)=>s+(gain(x.p)||0)*x.q,0),u:L.reduce((s,x)=>s+x.q,0)}}
