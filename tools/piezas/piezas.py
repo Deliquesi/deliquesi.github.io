@@ -20,7 +20,7 @@ def svg(s,w=450,h=470,cl='sil'): return f'<svg class="{cl}" viewBox="0 0 {w} {h}
 def copa(c='#3d51a4'):
     b='M70 26C22 112 6 214 58 298C98 360 156 382 206 388L206 432C206 450 122 452 104 464H346C328 452 244 450 244 432L244 388C294 382 352 360 392 298C444 214 428 112 380 26Z'
     return svg(f'<defs><clipPath id="cop"><path d="{b}"/></clipPath></defs><path d="{b}" fill="#fff"/><g clip-path="url(#cop)"><path d="M0 74C70 58 130 90 225 74S380 58 450 76V400H0Z" fill="#e9f0ff"/>'
-      +''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="#a9bdf0" stroke-width="4"/>' for x,y,r in [(66,214,8),(92,268,6),(388,190,7),(372,250,10),(350,300,6),(120,318,8),(404,140,5),(60,150,5)])
+      +''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="#a9bdf0" stroke-width="4"/>' for x,y,r in [(66,214,8),(92,268,6),(388,190,7),(372,250,10),(350,300,6),(120,318,8),(400,160,5),(52,176,5)])
       +f'</g><path d="{b}" fill="none" stroke="{c}" stroke-width="11" stroke-linejoin="round"/><path d="M70 26H380" stroke="{c}" stroke-width="11" stroke-linecap="round"/>'
       +lima(386,34,46,12)+chispa(24,54,17,c))
 def vaso(c='#e2571e'):
