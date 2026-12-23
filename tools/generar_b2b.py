@@ -114,6 +114,7 @@ for p in d['products']:
     grupo.setdefault(p['b'], p['g']); out.append(q)
 en_muro = [b for _, L in MURO for b in L]; hay = {q['b'] for q in out}
 if hay - set(en_muro): print('AVISO, marcas sin lugar en el muro (van al final):', sorted(hay - set(en_muro)))
+if hay - set(logos): print('marcas sin logo (salen con el nombre escrito):', sorted(hay - set(logos)))
 muro = [(g, [b for b in L if b in hay]) for g, L in MURO] + ([('Más marcas', sorted(hay - set(en_muro)))] if hay - set(en_muro) else [])
 marcas = [dict(b=b, k=slug(b), g=g, n=sum(q['b'] == b for q in out), d=tienda['brands'].get(grupo[b]) or tienda['brands'].get(b) or '',
                **({'l': logos[b]['l'] + '.webp'} if b in logos else {}), **({'bg': logos[b]['bg']} if logos.get(b, {}).get('bg') else {})) for g, L in muro for b in L]
