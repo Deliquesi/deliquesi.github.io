@@ -138,12 +138,15 @@ label{display:block;font-weight:700;font-size:.85rem;margin-top:10px}
 .need{font-size:.82rem;color:var(--cta);margin-top:6px;text-align:center}
 .empty{color:var(--muted);text-align:center;padding:40px 0;grid-column:1/-1}
 footer{padding:30px 0 10px;color:var(--muted);font-size:.82rem}
+/* atajo a los rubros cuando no entran en el encabezado */
+.ir{display:none;font:700 .8rem/1 var(--caps);letter-spacing:.05em;text-transform:uppercase;color:var(--gold);background:none;border:1.5px solid var(--gold);border-radius:99px;padding:8px 14px;align-self:center;margin-left:auto;white-space:nowrap;cursor:pointer}
+@media (hover:hover){.ir:hover{background:var(--gold);color:#0f1933}}
 @media (max-width:1260px){.wa{display:none}}
-@media (max-width:1130px){.mbar .rub{display:none}.rub.cel{display:block;padding:12px 0 14px}.rub.cel .wrap{flex-wrap:wrap}html{scroll-padding-top:74px}}
-@media (max-width:1000px){.walls{grid-template-columns:repeat(8,1fr)}.conds{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1130px){.ir{display:block}.mbar .rub{display:none}.rub.cel{display:block;padding:12px 0 14px}.rub.cel .wrap{flex-wrap:wrap}html{scroll-padding-top:74px}}
+@media (max-width:1000px){.logo small{display:none}.r1{gap:0 14px}.m{padding:0 9px}.walls{grid-template-columns:repeat(8,1fr)}.conds{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){
  .wrap{padding-left:10px;padding-right:10px}html{scroll-padding-top:56px}
- .mbar{top:-46px}.r1{height:auto;flex-wrap:wrap;padding:0}.logo{width:100%;height:46px;padding:4px 10px 0;font-size:1.7rem}.logo small{font-size:.82rem;margin-left:7px}
+ .ir{position:absolute;right:10px;top:8px}.mbar{top:-46px}.r1{height:auto;flex-wrap:wrap;padding:0}.logo{width:100%;height:46px;padding:4px 10px 0;font-size:1.7rem}.logo small{display:inline;font-size:.82rem;margin-left:7px}
  #nav{width:100%;height:46px;gap:0;justify-content:space-between}.dd{position:static}.m{padding:0 9px;font-size:.8rem;letter-spacing:.02em}
  .wall{padding-top:11px}.wall h1{font-size:1.35rem;display:block}.wall .hint{font-size:.88rem;margin:2px 0 0;display:block}
  .walls{grid-template-columns:repeat(5,1fr);gap:5px;margin-top:9px}.tile{height:47px;padding:5px;border-radius:9px}.tile.lab{display:none}.tile span{font-size:.68rem}
@@ -154,11 +157,12 @@ footer{padding:30px 0 10px;color:var(--muted);font-size:.82rem}
  .prices{grid-template-columns:1fr}.prices .pv b{display:inline;margin-left:4px;font-size:.84rem}.qty .bx{display:none}.qty{justify-content:center;gap:6px}.qty button{width:38px;height:38px}
  .mg{font-size:.86rem;padding:4px 7px}.bh{padding:14px;gap:12px;justify-content:center;text-align:center}.bh .bl{width:200px;height:90px}
 }
+@media (max-width:355px){.logo small{display:none}.m{padding:0 4px;font-size:.7rem}}
 </style>
 </head>
 <body>
 <header class="mbar" id="menu">
-  <div class="wrap r1"><a class="logo" href="#">Deli <em>Que Sí</em><small>para tu comercio</small></a><nav id="nav" aria-label="Categorías"></nav><div class="wa" id="contact"></div></div>
+  <div class="wrap r1"><a class="logo" href="#">Deli <em>Que Sí</em><small>para tu comercio</small></a><nav id="nav" aria-label="Categorías"></nav><button class="ir" id="ir">Rubros</button><div class="wa" id="contact"></div></div>
   <div class="rub"><div class="wrap"><h2>Rubros</h2><div class="chips rubros"></div></div></div>
 </header>
 
@@ -270,6 +274,7 @@ if(HOV){
   $('nav').addEventListener('mouseover',e=>{const d=e.target.closest('.dd');if(d)abrir(d);else shut()});
   $('nav').addEventListener('mouseleave',()=>shut())}
 
+$('ir').addEventListener('click',()=>{const m=st.marca;if(m)go({});setTimeout(()=>scrollTo({top:document.querySelector('.rub.cel').getBoundingClientRect().top+scrollY-(innerWidth<=760?46:$('menu').offsetHeight),behavior:'smooth'}),m?80:0)});
 function rubros(){const h=RUBROS.map(([id,n])=>`<button class="chip" data-r="${id}" aria-pressed="${st.rubro===id}">${n}</button>`).join('');document.querySelectorAll('.rubros').forEach(x=>x.innerHTML=h)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b)go({rubro:st.rubro===b.dataset.r?'':b.dataset.r})});
 
