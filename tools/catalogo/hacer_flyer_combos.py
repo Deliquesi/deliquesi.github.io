@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Flyer A5 de combos, versión azul y versión con fondo blanco (menos tinta), en PDF y PNG.
+"""Flyer A5 de combos, versión azul para mandar por celular, en PDF y PNG. El de fondo blanco para imprimir sale de tools/piezas/flyer_combos.py.
 Uso: python3 tools/catalogo/hacer_flyer_combos.py [carpeta_de_salida]
 Lee data/catalogo.json: correrlo después de actualizar la tienda. SEL = los 8 combos que salen; CORTO = la línea de cada uno."""
 import json,html,re,os,sys,tempfile
@@ -24,7 +24,7 @@ body=f'''<div class="page" id="p"><div class="frame"></div><div class="k">Combos
 open(T+'combos.html','w',encoding='utf-8').write(f'<!DOCTYPE html><html lang="es-AR"><head><meta charset="utf-8"><title>Combos Deli Que Sí</title><style>{css}</style></head><body>{body}</body></html>')
 with sync_playwright() as p:
     b=p.chromium.launch(); g=b.new_page(viewport={'width':1748,'height':2480})
-    for n,h in (('Flyer_Combos_DeliQueSi',''),('Flyer_Combos_DeliQueSi_fondo_blanco','#light')):
+    for n,h in (('Flyer_Combos_DeliQueSi',''),):
         g.goto('file://'+T+'combos.html'+h); g.reload(); g.wait_for_timeout(900); print(g.evaluate("[document.querySelector('.foot').getBoundingClientRect().bottom,document.querySelector('.legal').getBoundingClientRect().top,...[...document.querySelectorAll('.tx')].map(t=>t.scrollHeight-t.clientHeight)]"))
         g.screenshot(path=O+n+'.png'); g.pdf(path=O+n+'.pdf',width='148mm',height='210mm',print_background=True,scale=148/(1748/96*25.4))
     b.close()
