@@ -188,10 +188,29 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (min-width:561px){.grid.feat-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
 
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:22px;color:var(--muted)}
-.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.brands button{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 13px;font-weight:700;font-size:.88rem}
-.brands button:hover{border-color:var(--cobalt);color:var(--cobalt)}
-.brands button small{font-weight:600;color:var(--muted);margin-left:4px}
+.brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:16px}
+.brands button{background:#fff;border:1.5px solid var(--line);border-radius:12px;height:62px;padding:8px 9px;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:.95rem;line-height:1.05;overflow:hidden}
+.brands button:hover{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.brands img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+@media (max-width:560px){.brands{grid-template-columns:repeat(4,1fr);gap:6px}.brands button{height:54px;padding:6px}}
+
+/* Logos de las marcas */
+.blogos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 4px}
+.pb .blogos{min-height:32px}
+.blogo{width:auto;height:auto;max-width:104px;max-height:32px;object-fit:contain}
+.blogo.bg{padding:4px 7px;border-radius:6px}
+.pb .blogos.x2 .blogo{max-width:58px;max-height:26px}
+.brand-h .blogos{align-self:center;margin:0}
+.brand-h .blogo{max-width:150px;max-height:50px}
+.brand-h .blogos.x2 .blogo{max-width:92px;max-height:38px}
+.det-info .blogo{max-width:190px;max-height:72px}
+.det-info .blogos.x2 .blogo{max-width:120px;max-height:52px}
+/* Qué trae el combo */
+.inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.inc a{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px;text-decoration:none;height:100%}
+.inc a:hover{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.inc img.f{width:84px;height:84px;object-fit:contain;flex:none}
+.inc b{display:block;line-height:1.2}.inc small{color:var(--muted);font-size:.84rem}
 .res-h{font:700 .72rem/1.3 var(--caps);letter-spacing:.16em;text-transform:uppercase;color:var(--cobalt);margin:26px 0 12px}
 
 /* Ficha de producto */
@@ -394,6 +413,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
     </ul>
 
     <div class="pillars">
+      <a class="pillar" href="#combos" data-go="combos"><span class="pk">Dos o tres que van juntos</span><b>Combos</b><span class="d">Negroni argentino, picada con Malbec, desayuno francés, noche de pastas. Elegidos para que combinen y a mejor precio que sueltos.</span><span class="go">Ver los combos →</span></a>
       <a class="pillar" href="#almacen" data-go="almacen"><span class="pk">Del mundo a tu mesa</span><b>Importados</b><span class="d">De Francia, Escocia, Perú, Estados Unidos y más. Mostazas, mermeladas, chocolates, aguas, cervezas y licores de marcas que se ven en pocas vinotecas y delis, ahora a un mensaje de distancia.</span><span class="go">Ver el almacén gourmet →</span></a>
       <a class="pillar" href="#snacks" data-go="snacks"><span class="pk">La picada, resuelta</span><b>Snacks</b><span class="d">Jamón ibérico, pretzels crocantes, papas nativas peruanas, aceitunas españolas rellenas, hummus y quesos ingleses, españoles y franceses. Abrís, servís y la mesa queda distinta en cinco minutos.</span><span class="go">Ver snacks y picada →</span></a>
       <a class="pillar" href="#regaleria" data-go="regaleria"><span class="pk">Listo para el arbolito</span><b>Regalería</b><span class="d">Estuches y packs que ya vienen armados: para el amigo invisible, el regalo de fin de año de la oficina o ese que «ya tiene todo». Sin envolver nada.</span><span class="go">Ver regalería →</span></a>
@@ -528,7 +548,14 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
 
 <script>
 const WA = "5491156253726";
-let FAMS = [], P = [], BR = {}, byId = {}, MIN = [];
+let FAMS = [], P = [], BR = {}, byId = {}, MIN = [], LG = {};
+/* Logos: data/marcas.json. Un combo muestra los logos de las marcas que trae (bs). */
+const marcasDe = p => p.bs || [p.b];
+const logoImg = b => { const l = LG[b]; return l ? `<img class="blogo${l.bg ? " bg" : ""}" src="img/marcas/${l.l}.webp" alt="${esc(b)}" width="${l.w}" height="${l.h}" loading="lazy" decoding="async"${l.bg ? ` style="background:${l.bg}"` : ""}>` : ""; };
+function logosHtml(bs){
+  const con = bs.filter(b => LG[b]);
+  return con.length === bs.length ? `<div class="blogos${bs.length > 1 ? " x2" : ""}">${bs.map(logoImg).join("")}</div>` : `<p class="pbrand">${esc(bs.join(" + "))}</p>`;
+}
 
 const money = n => "$ " + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -562,7 +589,7 @@ function pic(p, big){
 }
 function card(p, big){
   const extra = big && p.d ? `<p class="pdesc">${esc(p.d)}</p>` : p.sd ? `<p class="pdesc">${esc(p.sd)}</p>` : "";
-  return `<article class="p${big ? " big" : ""}">${pic(p, big)}<div class="pb"><p class="pbrand">${esc(p.b)}</p><h4><a class="plink" href="#p-${p.id}">${esc(p.n)}</a></h4><p class="psize">${esc(p.s)}</p>${extra}<div class="prow"><span class="price">${priceHtml(p)}</span><div class="ctl" data-ctl="${p.id}"></div></div></div></article>`;
+  return `<article class="p${big ? " big" : ""}">${pic(p, big)}<div class="pb">${logosHtml(marcasDe(p))}<h4><a class="plink" href="#p-${p.id}">${esc(p.n)}</a></h4><p class="psize">${esc(p.s)}</p>${extra}<div class="prow"><span class="price">${priceHtml(p)}</span><div class="ctl" data-ctl="${p.id}"></div></div></div></article>`;
 }
 function renderCatalog(){
   $("chips").innerHTML = FAMS.map(f => `<a href="#${f.id}" data-go="${f.id}">${esc(f.chip)}</a>`).join("") + `<a href="#marcas" data-go="marcas">Marcas</a>`;
@@ -570,21 +597,28 @@ function renderCatalog(){
     const items = P.filter(p => p.f === f.f);
     const groups = [];
     items.forEach(p => { let g = groups.find(x => x.g === p.g); if (!g) groups.push(g = {g:p.g, o:p.o, bl:p.bl, bp:p.bp, items:[]}); g.items.push(p); });
-    return `<section class="fam" id="${f.id}"><header class="fam-h"><p class="count">${items.length} productos</p><h2>${esc(f.name)}</h2><p>${esc(f.desc)}</p></header>
+    return `<section class="fam" id="${f.id}"><header class="fam-h"><p class="count">${items.length} ${f.f === "combos" ? "combos" : "productos"}</p><h2>${esc(f.name)}</h2><p>${esc(f.desc)}</p></header>
       ${f.band ? `<div class="bandimg"><img loading="lazy" src="img/jd_band.jpg" width="1176" height="505" alt="Ilustraciones de la marca James Deakin: Time to drink your Gin and Tonic"></div>` : ""}
-      ${groups.map(g => `<div class="brand"><div class="brand-h"><h3>${esc(g.g)}</h3>${g.o && g.o !== "Varios" ? `<span class="origin">${esc(g.o)}</span>` : ""}<p>${esc(g.bl || "")}</p></div>
+      ${groups.map(g => `<div class="brand"><div class="brand-h">${groupHead(g)}${g.o && g.o !== "Varios" ? `<span class="origin">${esc(g.o)}</span>` : ""}<p>${esc(g.bl || "")}</p></div>
         ${g.bp ? `<div class="brandpic"><img loading="lazy" src="img/${g.bp}" alt="${esc(g.g)}"></div>` : ""}
         <div class="grid${f.feat && g.items.some(p => p.d) ? " feat-grid" : ""}">${g.items.map(p => card(p, f.feat && !!p.d)).join("")}</div></div>`).join("")}
     </section>`;
   }).join("") + brandsHtml();
   renderAllCtl();
 }
+/* Encabezado de cada marca: el logo; si el grupo junta varias marcas, el nombre y los logos */
+function groupHead(g){
+  const bs = [...new Set(g.items.map(p => p.b))], con = bs.filter(b => LG[b]);
+  if (!con.length || g.items[0].inc) return `<h3>${esc(g.g)}</h3>`;
+  const solo = con.length === bs.length && (bs.length === 1 || / y /.test(g.g));
+  return `<h3${solo ? ' class="sr"' : ""}>${esc(g.g)}</h3><div class="blogos${con.length > 1 ? " x2" : ""}">${con.map(logoImg).join("")}</div>`;
+}
 function brandsHtml(){
   const count = {};
-  P.forEach(p => { count[p.b] = (count[p.b] || 0) + 1; });
+  P.forEach(p => { if (!p.inc) count[p.b] = (count[p.b] || 0) + 1; });
   const names = Object.keys(count).sort((a, b) => a.localeCompare(b, "es"));
   return `<section class="fam" id="marcas"><header class="fam-h"><p class="count">${names.length} marcas</p><h2>Todas las marcas</h2><p>Tocá una marca para ver todos sus productos.</p></header>
-    <div class="brands">${names.map(n => `<button type="button" data-brand="${esc(n)}">${esc(n)}<small>${count[n]}</small></button>`).join("")}</div></section>`;
+    <div class="brands">${names.map(n => `<button type="button" data-brand="${esc(n)}" title="${esc(n)}: ${count[n]} ${count[n] === 1 ? "producto" : "productos"}">${logoImg(n) || esc(n)}</button>`).join("")}</div></section>`;
 }
 function ctlHtml(id){
   const q = state.cart[id] || 0, n = esc(byId[id].n);
@@ -603,7 +637,7 @@ function related(p){
   return same.concat(others.slice(k), others.slice(0, k)).slice(0, 6);
 }
 function featRows(p){
-  const rows = [["Marca", p.b], ["Presentación", p.s]];
+  const rows = p.inc ? [["Trae", p.s]] : [["Marca", p.b], ["Presentación", p.s]];
   if (p.o) rows.push(["Origen", p.o]);
   rows.push(["Categoría", famOf(p).name]);
   (p.ft || []).forEach(r => rows.push(r));
@@ -622,13 +656,13 @@ function detailHtml(p){
     : `<div class="ph-in"><span class="ph-b">${esc(p.ph[0])}</span><span class="ph-n">${esc(p.ph[1])}</span><span class="ph-o">${esc(p.ph[2])}</span></div>`;
   return `<nav class="crumbs" aria-label="Estás en">
       <a class="back" href="#" data-back>← Volver</a>
-      <a href="#${f.id}" data-go="${f.id}">${esc(f.chip)}</a>${f.chip === p.b ? "" : `<span aria-hidden="true">›</span>
+      <a href="#${f.id}" data-go="${f.id}">${esc(f.chip)}</a>${f.chip === p.b || p.inc ? "" : `<span aria-hidden="true">›</span>
       <button type="button" data-brand="${esc(p.b)}">${esc(p.b)}</button>`}
     </nav>
     <article class="det">
       <div class="det-pic${p.ph2 ? " photo" : ""}${tall ? " tall" : ""}${src ? "" : " ph"}">${img}${tagsHtml(p)}${p.k === "line" ? `<span class="note">Foto ilustrativa</span>` : ""}</div>
       <div class="det-info">
-        <p class="pbrand">${esc(p.b)}</p>
+        ${logosHtml(marcasDe(p))}
         <h1 class="det-n">${esc(p.n)}</h1>
         <p class="det-s">${esc(p.s)}${p.o ? " · " + esc(p.o) : ""}</p>
         ${p.sd ? `<p class="det-sd">${esc(p.sd)}</p>` : ""}
@@ -644,6 +678,7 @@ function detailHtml(p){
         <div class="det-buy"><div class="ctl" data-ctl="${p.id}"></div><button type="button" class="ghost" data-cart>Ver mi pedido</button></div>
       </div>
     </article>
+    ${p.inc ? `<section class="det-sec"><h2>Qué trae</h2><ul class="inc">${p.inc.map(([id, n]) => { const q = byId[id]; return q ? `<li><a href="#p-${id}"><img class="f" src="img/${q.i}" alt="" loading="lazy"><span><b>${n > 1 ? n + " × " : ""}${esc(q.n)}</b><small>${esc(q.b)} · ${esc(q.s)}</small></span></a></li>` : ""; }).join("")}</ul></section>` : ""}
     <section class="det-sec"><h2>Características</h2><table class="det-tab">${featRows(p)}</table></section>
     <section class="det-sec"><h2>Descripción</h2><div class="det-txt">${descHtml(p)}</div></section>
     ${rel.length ? `<section class="det-sec"><h2>También te puede interesar</h2><div class="grid">${rel.map(q => card(q)).join("")}</div></section>` : ""}`;
@@ -892,8 +927,9 @@ function start(data){
 }
 async function boot(){
   try {
-    const r = await fetch("data/catalogo.json", {cache: "no-cache"});
+    const [r, lg] = await Promise.all([fetch("data/catalogo.json", {cache: "no-cache"}), fetch("data/marcas.json", {cache: "no-cache"}).then(x => x.ok ? x.json() : {}).catch(() => ({}))]);
     if (!r.ok) throw new Error("HTTP " + r.status);
+    LG = lg;
     const d = await r.json();
     FAMS = d.fams || []; P = d.products || []; BR = d.brands || {}; MIN = d.min || [];
     $("fArea").innerHTML = `<option value="">Elegí tu zona</option>` + MIN.map((m, i) => `<option value="${i}">${esc(m.z)} · mínimo ${money(m.m)}</option>`).join("") +
@@ -905,7 +941,7 @@ async function boot(){
   byId = Object.fromEntries(P.map(p => [p.id, p]));
   P.forEach(p => { p._t = norm([p.n, p.b, p.g, p.s, p.o].join(" ")); });
   document.querySelectorAll("[data-price]").forEach(el => { const p = byId[el.dataset.price]; if (p) el.innerHTML = priceHtml(p); });
-  document.querySelectorAll("[data-count]").forEach(el => { el.textContent = String(Math.floor(P.length / 10) * 10); });
+  document.querySelectorAll("[data-count]").forEach(el => { el.textContent = String(Math.floor(P.filter(p => !p.inc).length / 10) * 10); });
   start({});
 }
 boot();

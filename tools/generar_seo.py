@@ -16,8 +16,8 @@ fm = lambda x: '$' + f'{x:,}'.replace(',', '.')
 def precio(p): return (f"USD {p['p']} por kg" if p.get('usd') else fm(p['p']))
 mins = '; '.join(f"{m['z']}: {fm(m['m'])}" for m in d.get('min', []))
 DESC = ('Deli Que Sí es un almacén gourmet a domicilio en Buenos Aires (CABA y GBA): más de 260 productos importados y de autor, '
-        'gin James Deakin (distribuidor y representante oficial), hidromiel Golden Kragë, vinos Tierras Altas, chocolates, '
-        'mermeladas, snacks para picada, jamón ibérico, regalería y combos navideños. Pedidos por WhatsApp, envío sin cargo a CABA y GBA.')
+        'gin James Deakin (distribuidor y representante oficial), vermut Testa Matta, hidromiel Golden Kragë, vinos Tierras Altas, chocolates, '
+        'mermeladas, snacks para picada, jamón ibérico, regalería y combos armados para brindar, para la picada y para regalar. Pedidos por WhatsApp, envío sin cargo a CABA y GBA.')
 
 # productos.html
 esc = html.escape
@@ -80,7 +80,7 @@ for f in F:
     if n: L.append(f'- {f["name"]} ({n} productos): {f.get("desc","")}')
 L += ['', '## Productos destacados', '']
 for p in P:
-    if p['f'] in ('jd', 'gk') or p.get('pa'):
+    if p['f'] in ('jd', 'gk', 'combos') or p['id'] == 'tm-rosso' or p.get('pa'):
         L.append(f'- {p["n"]} ({p["b"]}, {p.get("s","")}): {precio(p)}{" (antes " + fm(p["pa"]) + ")" if p.get("pa") else ""} — {BASE}/#p-{p["id"]}')
 L += ['', f'Precios vigentes desde el {d.get("v","")}. Actualizado el {hoy}.']
 open('llms.txt', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
@@ -117,5 +117,5 @@ with open('catalogo-meta.csv', 'w', newline='', encoding='utf-8') as fh:
         desc = (p.get('ld') or p.get('d') or p.get('sd') or p.get('s') or p['n']).replace('\n', ' ')[:4900]
         base_price = p.get('pa') or p['p']
         w.writerow([p['id'], f'{p["n"]}'[:150], desc, 'in stock', 'new', f'{base_price} ARS', f'{BASE}/#p-{p["id"]}',
-                    foto_meta(p), p['b'][:100], fam.get(p['f'], ''), f'{p["p"]} ARS' if p.get('pa') else ''])
+                    foto_meta(p), ('Deli Que Sí' if p.get('inc') else p['b'])[:100], fam.get(p['f'], ''), f'{p["p"]} ARS' if p.get('pa') else ''])
 print('ok', len(P), 'productos')

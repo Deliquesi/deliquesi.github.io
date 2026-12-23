@@ -1,6 +1,6 @@
 # Deli Que Sí
 
-> Deli Que Sí es un almacén gourmet a domicilio en Buenos Aires (CABA y GBA): más de 260 productos importados y de autor, gin James Deakin (distribuidor y representante oficial), hidromiel Golden Kragë, vinos Tierras Altas, chocolates, mermeladas, snacks para picada, jamón ibérico, regalería y combos navideños. Pedidos por WhatsApp, envío sin cargo a CABA y GBA.
+> Deli Que Sí es un almacén gourmet a domicilio en Buenos Aires (CABA y GBA): más de 260 productos importados y de autor, gin James Deakin (distribuidor y representante oficial), vermut Testa Matta, hidromiel Golden Kragë, vinos Tierras Altas, chocolates, mermeladas, snacks para picada, jamón ibérico, regalería y combos armados para brindar, para la picada y para regalar. Pedidos por WhatsApp, envío sin cargo a CABA y GBA.
 
 - Tienda y pedidos: https://deliquesi.github.io/ (el pedido se arma en la web y se envía por WhatsApp)
 - Lista completa de productos con precios: https://deliquesi.github.io/productos.html
@@ -13,6 +13,7 @@
 ## Categorías
 
 - James Deakin y Camaradas (7 productos): El London Dry Gin argentino premiado, destilado cuatro veces en Mendoza; las Gin Bubbles, el regalo de esta Navidad; y los destilados Camaradas de Alessandro Conti. Somos distribuidores y representantes oficiales de James Deakin: te llega directo de la destilería, con la gorra o la remera de la marca si querés completar el regalo.
+- Combos y experiencias (14 productos): Dos o tres productos que van juntos, a mejor precio que sueltos: para brindar, para la picada, para cocinar o para viajar un rato sin moverte de casa.
 - Hidromiel Golden Kragë (4 productos): La bebida nórdica ancestral, la de los vikingos: miel y agua fermentadas, con un proceso parecido al del vino pero con miel en lugar de uva. Golden Kragë lo hace en Córdoba, en cuatro variedades, tres de ellas con medalla: la Nórdica ganó la Copa de Oro en la Copa Nacional de Hidromieles. La novedad para brindar y regalar en estas Fiestas.
 - Regalería (11 productos): Estuches y packs que ya vienen listos para regalar: los dejás bajo el arbolito y quedás como un rey. Mermeladas francesas en su caja con cuchara de cerámica, el gift pack de Perrier con su vaso, bitters de coctelería en miniatura y el jarrito de cobre del Moscow Mule. Resuelven el amigo invisible, el regalo de fin de año de la oficina y a ese que «ya tiene todo».
 - Vinos y champagne (5 productos): Los vinos de Bodega Tierras Altas, de Luján de Cuyo, Mendoza: un Malbec Estate de 96 puntos, un rosé de Malbec y un Chenin dulce natural para el postre. Y para el brindis de las doce, champagne francés G. Richomme.
@@ -22,7 +23,7 @@
 - Almacén gourmet (53 productos): Lo que le sube el nivel a la comida de todos los días: mostazas francesas Maille y Bornibus, salsas picantes Cholula, especias Badia, sopas Campbell's, salsas Prego para la pasta y aceites de oliva extra virgen. Ingredientes de las cocinas del mundo, a un mensaje de distancia.
 - Aguas, jugos y sin alcohol (21 productos): Para la mesa de todos: Perrier y sus aguas saborizadas, jugos Fruggina 100% fruta, jugo de tomate para el Bloody Mary y refrescos orgánicos Bragg.
 - La barra en casa (23 productos): Todo para que el gin tonic salga como en el bar: tónicas, ginger ale y ginger beer Britvic, bitters alemanes The Bitter Truth y jarabes franceses Giffard. Sumale una botella de James Deakin y tenés la barra armada.
-- Licores, vodkas, piscos y rones (30 productos): Destilados y licores importados para armar la barra o hacer un regalo importante: vodka polaco Pravda, piscos peruanos Barsol, rones Planteray, licores franceses Giffard y los licores de autor Muyu.
+- Vermut, licores, vodkas, piscos y rones (31 productos): Para la previa, el trago o un regalo importante: el vermut mendocino Testa Matta, vodka polaco Pravda, piscos peruanos Barsol, rones Planteray, licores franceses Giffard y los licores de autor Muyu.
 - Cervezas importadas (25 productos): Cervezas del mundo para salir de lo de siempre: peruanas, alemanas, francesas, holandesas y belgas, en botella y en lata grande.
 
 ## Productos destacados
@@ -38,5 +39,20 @@
 - Hidromiel Nórdica (Golden Kragë, 750 ml · 13% alc.): $32.000 — https://deliquesi.github.io/#p-gk-nordica
 - Hidromiel Tradicional (Golden Kragë, 750 ml · 13% alc.): $32.000 — https://deliquesi.github.io/#p-gk-tradicional
 - Hidromiel Viking Blood (Golden Kragë, 750 ml · 13% alc.): $32.000 — https://deliquesi.github.io/#p-gk-viking
+- Vermouth Rosso tipo Torino (Testa Matta, 750 ml · 17% alc.): $27.000 — https://deliquesi.github.io/#p-tm-rosso
+- Gin tonic James Deakin (Combo, Gin James Deakin 750 ml + 4 tónicas Britvic): $40.000 (antes $44.500) — https://deliquesi.github.io/#p-cb-gintonic
+- Negroni argentino (Combo, Gin James Deakin 750 ml + vermut Testa Matta 750 ml): $53.900 (antes $56.900) — https://deliquesi.github.io/#p-cb-negroni
+- La hora del vermut (Combo, Vermut Testa Matta 750 ml + Perrier 750 ml + papas nativas Tiyapuy): $43.800 (antes $45.700) — https://deliquesi.github.io/#p-cb-vermut
+- Bloody Mary (Combo, Vodka Pravda 200 ml + 2 jugos de tomate Campbell's): $35.300 (antes $39.300) — https://deliquesi.github.io/#p-cb-bloodymary
+- Shirley Temple, sin alcohol (Combo, Granadina Giffard 1 litro + 4 ginger ale Britvic): $57.300 (antes $63.700) — https://deliquesi.github.io/#p-cb-shirley
+- Picada con Malbec (Combo, Queso ibérico García Baquero 150 g + Pretzel Crisps 204 g + Malbec Estate 750 ml): $56.600 (antes $61.100) — https://deliquesi.github.io/#p-cb-picada
+- Dip Philadelphia (Combo, Queso crema Philadelphia 150 g + pretzels Snyder's 318 g): $28.900 (antes $31.800) — https://deliquesi.github.io/#p-cb-dip
+- Noche de cervezas (Combo, Erdinger Dunkel 500 ml + Cusqueña Negra 330 ml + pretzels Snyder's 318 g): $31.900 (antes $35.500) — https://deliquesi.github.io/#p-cb-cervezas
+- Experiencia Perú (Combo, Cusqueña Negra 330 ml + Cusqueña de Trigo 330 ml + papas nativas Tiyapuy 142 g): $22.300 (antes $24.800) — https://deliquesi.github.io/#p-cb-peru
+- Experiencia Bélgica (Combo, 3 cervezas Gulden Draak de 330 ml: Classic, 9000 Quadruple y Brewmaster): $36.400 (antes $40.500) — https://deliquesi.github.io/#p-cb-belgica
+- Desayuno francés (Combo, Estuche de 3 mermeladas St. Dalfour con cuchara + galletas La Mère Poulard 125 g): $40.000 (antes $44.500) — https://deliquesi.github.io/#p-cb-desayuno
+- Noche de hamburguesas (Combo, Ketchup Kansas + barbacoa Kansas + mostaza Dijon Maille): $19.800 (antes $22.100) — https://deliquesi.github.io/#p-cb-hamburguesas
+- Noche de pastas (Combo, Spaghetti Bonalma 500 g + salsa de tomate Prego 396 g + Malbec Estate 750 ml): $31.900 (antes $33.600) — https://deliquesi.github.io/#p-cb-pastas
+- Clásicos Campbell's (Combo, 3 sopas en lata: tomate, crema de champiñones y pollo con fideos): $25.800 (antes $28.700) — https://deliquesi.github.io/#p-cb-campbells
 
-Precios vigentes desde el 01/12/2026. Actualizado el 2026-12-03.
+Precios vigentes desde el 01/12/2026. Actualizado el 2026-12-23.
